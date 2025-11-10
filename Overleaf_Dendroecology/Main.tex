@@ -1,0 +1,139 @@
+\documentclass[a4paper, 11pt]{article}
+
+% graphics package
+\usepackage{graphicx} 
+\usepackage{wrapfig}
+\usepackage{caption}
+\usepackage{setspace}%spacing margins
+
+\captionsetup{font={small, it}} 
+\captionsetup{labelfont=bf}
+
+% enhanced citation package 
+\usepackage{natbib}
+%\bibpunct{(}{)}{;}{a}{}{,}  % to adjust punctuation in references
+\usepackage[utf8]{inputenc}
+\usepackage{array}
+% adjust caption properties
+\usepackage[margin=10pt, font=small, labelfont=bf]{caption} 
+
+\usepackage{multirow}%for multiple rows in a talbe
+\usepackage{siunitx}%\SI{}{\degreeCelsius}
+
+% make page margins smaller to avoid wasting paper when reviewing all your papers
+%\usepackage[margin=1in]{geometry}   % note that default page margins are much wider in LaTeX for a reason (research shows 60-70 characters per line may be best for readibility)
+
+% hyperrefs on, with nicer colors
+\usepackage{color}
+\usepackage{xcolor}
+\usepackage[]{hyperref}
+\definecolor{darkblue}{rgb}{0,0,.5}
+\hypersetup{colorlinks=true, breaklinks=true, linkcolor=darkblue, menucolor=darkblue, urlcolor=darkblue, citecolor=darkblue}
+
+% enhanced tables
+\usepackage{multicol}              
+\usepackage{multirow}
+\usepackage{booktabs}  
+%Arial
+\usepackage{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+%Margins
+\usepackage[left=2cm,top=2.5cm,right=2.5cm,bottom=2.5cm]{geometry}
+
+\usepackage{amsmath}
+
+%This is my \textbf{first} \emph{sentence}.(Fett, kursiv)
+
+%This is my \textit{second} sentence.(Kursiv)
+
+%\begin{equation}
+%m = \left( \frac{a \cdot b}{c} \right) 
+%\end{equation}
+\usepackage{csquotes} % for using \enquote{} and displayquote environment
+
+\usepackage{placeins} %for wrapfigure
+\setstretch{1.4}
+
+\begin{document}
+\input{TitlePage}
+
+\newpage
+\thispagestyle{empty}
+\tableofcontents
+
+
+\newpage
+\setcounter{page}{1}
+\pagenumbering{arabic}
+\section{Introduction}
+The water conducting system of plants plays a crucial role in maintaining physiological functions, with anatomical characteristics profoundly impacting hydraulic conductivity efficiency \citep{brown1978physiological, song2022pit}. Under environmental stress, such as drought, the delicate balance between hydraulic efficiency and stability is challenged \citep{reyes2002xylem}. Embolisms formed within xylem vessels disrupt the water column, triggering physiological responses and potentially leading to plant mortality \citep{urli2013xylem}. Despite efforts to understand vulnerability to cavitation, factors determining susceptibility remain complex \citep{hargrave1994conduit}. The trade-off is the decision between a larger lumen and a higher hydraulic conductivity or a thicker cell wall and thus a higher stability of the tracheid and a lower risk of embolism \citep{tyree1989vulnerability, baas2004evolution}. Our study aims to elucidate the trade-off between efficiency and stability in spruce trees' water conducting system, particularly focusing on the hydraulic conductivity changes during the drought year of 2003 compared to 2002 and 2004. By examining wood anatomy and tracheid dimensions, we seek to understand how these features influence hydraulic conductivity and vulnerability to embolism.
+\section{Material and Methods}
+\subsection{Sampling}
+Stem cross‐sections (stem discs) were taken from breast height (± 1.3 m) and from ± 11.5 m shaft height from a felled spruce (Norway spruce, Picea abies L.) from the Conventwald (Baden-Württemberg, Germany). Sample tree characteristics can be derived from Tab. \ref{tab:tree_characteristics}.
+
+\begin{table}[h]
+\captionsetup{justification=raggedright,singlelinecheck=false}
+\caption{Tree characteristics of the sampled Norway spruce}
+\centering
+\begin{tabular}{|l|l|l|p{2cm}|p{2cm}|l|}
+\hline
+Tree species & DBH [cm] & Tree length [m] & Crown class acc. to Kraft & Relative crown length [\%] & Sampling cross-section [m] \\ \hline
+Spruce       & 65.3     & 29.5            & 1                          & 35                         & \begin{tabular}[c]{@{}l@{}}1.05 to 1.50\\ 11.65 and 11.70\\ 21.85 and 21.9\end{tabular} \\ \hline
+\end{tabular}
+\label{tab:tree_characteristics}
+\end{table}
+
+To assess the tree ring characteristics, namely the cell structure and the density profiles, squared strips were cut out of the cross-sections with a band or circular saw and glued to a glass slide with double‐sided adhesive tape. The cross‐sectional surfaces were milled flat with an ultra‐precision milling machine (evenness $<$ 2 $\mu$m). According to \cite{larysch20222018} the wood anatomy and tracheid dimensions were measured, by recording a digital image of a thin section of a tree ring from the processed sample. Cell dimensions were measured using the image analysis software ROXAS \citep{von2014roxas}. From ROXAS images, for each cell the cell radial diameter (CRD), the lumen radial diameter (LRD), the wall tangential thickness (WTT) and the cell numer (CN) was characterized.
+(Source: Lab protocol).
+
+\subsection{Analysis B: Cell structure}
+
+By analyzing the cell structure of the spruce in the years 2002 to 2004, the cell structural response to the drought year 2003 is to be examined. The cell parameters  “radial cell lumen diameter” and have been measured along a row of cells for the selected calendar years using the cell structure measuring system.
+The hydraulic conductivity was assessed by calculating the volume flow based on the Hagen-Poiseuille law:
+\begin{equation}
+\text{Volume flow (m}^3\text{/s)} = \frac{\pi i r^4}{8 \eta}
+\text{, where} \quad r = \text{cell lumen radius, } 
+\eta = \text{viscosity (water at 20 °C: } \eta = 1)
+\end{equation}
+Hydraulic   conductivity   of  the  xylem  is computed  as  the  quotient  of  mass  flow  rate and pressure  gradient \citep{sperry1988method}. The pressure gradient has not been measured in this laboratory curse, henceforth the volume flow is taken as a proxy for the hydraulic conductivity.
+
+According to \cite{hacke2001functional}, cell wall reinforcement was calculated:
+\begin{equation}
+\text{Cell wall reinforcement} = \left( \frac{{2 \times \text{WTT}}}{{\text{LRD}}} \right)^2
+\end{equation}
+, where LRD= Lumen Radial Diameter and WTT=Wall Tangential Thickness
+\vspace{1pt}
+To derive the mean intra‐annual course of the cell parameters, the series of measurements of different lengths were standardized to a uniform length. This was done by converting the distance vector of the individual series of measurements into a percentage scale so that all series start at $0\%$ and end at $100\%$. The data was analyzed using \cite{team2020rstudio}.
+
+\section{Results and Discussion}
+As indicated in Fig. \ref{fig:VolFlow}, the drought year of 2003 had a strong impact on the volume flow of the Norway spruce. The tree built cells with wider lumen, enhancing the water flow from roots to leaves and taking the risk of embolism. This behaviour was particularly pronounced in the early-wood of the tree. The pre-drought year (2002) and the post-drought year (2004), had similar and contrary characteristics and formed cells with higher cell wall reinforcement (Fig. \ref{fig:Reinforce}) as well as a lower wall tangential thickness (Fig. \ref{fig:WTT}), resulting in a lower volume flow (Fig.\ref{fig:VolFlow}). It seems that the analyzed Norway spruce focused on hydraulic efficiency by transporting water under large tension, but not on hydraulic safety. Since Norway spruce is often planted outside its natural range, \citep{spieker2002central}, and because of its shallow root system, the productivity of Norway spruce is often water-limited \citep{jyske2010effect, andreassen2006regional}.
+
+\newpage
+\begin{wrapfigure}{L}{6cm}
+    \includegraphics[width=6cm]{VolumeFlow.jpg}
+  \caption{Volume flow of the cross-sections from 2002-2004; in 2003 trees were water-stressed}
+  \label{fig:VolFlow}
+    \vspace{3pt} 
+    \includegraphics[width=6cm]{WTT.jpg}
+  \caption{Cell wall thickness (CWT) of the cross-sections from 2002-2004, in 2003 trees were water-stressed}
+  \label{fig:WTT}
+  \vspace{3pt}
+ \includegraphics[width=6cm]{Reinforce.jpg}
+  \caption{Cell wall reinforcement of the cross-sections from 2002-2004, in 2003 trees were water-stressed}
+  \label{fig:Reinforce} 
+\end{wrapfigure}
+Water-limitation and the resulting physiological restrictions can be (and were in the past) mortal to Norway spruce and could explain the short-term adaption in 2003 towards a higher hydraulic efficiency. Other studies also showed the plasticity of the hydraulic properties in trees \citep{mencuccini2003ecological, gleason2016weak}, but the risks and trade-offs of hydraulic efficiency and hydraulic safety are species-dependent and not always clear \citep{baas2004evolution}. Therefore, it is necessary to analyze a longer time series, to investigate whether the reaction of the Norway spruce was indeed only a short-term strategy, or, if in the drought years beginning in 2018, similar patterns can be observed.
+
+\section{Conclusion}
+The impact of the drought year on the Norway spruce volume flow is evident, leading to the development of a wider lumen to enhance water transport despite the risk of embolism, especially in the early-wood when water-supply is crucial for the tree. Both the pre-drought (2002) and post-drought (2004) years exhibited similar and contrary characteristics, including lower volume flow and reduced wall tangential thickness as well as a higher cell wall reinforcement. While previous studies highlight the plasticity of hydraulic properties in trees, the species-dependent risks and trade-offs between efficiency and safety remain unclear, necessitating a longer time series analysis to determine the persistence of these patterns, especially in light of recent drought events beginning in 2018.
+
+\bibliographystyle{chicago} 
+
+% this is the bibtex libary file.
+\clearpage
+
+\bibliography{Dendro}
+
+\end{document}
+
+- pits? https://nph.onlinelibrary.wiley.com/doi/full/10.1002/ppp3.29 
